@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How UniStash Works | Student Storage for NMU | Gqeberha</title>
+    <meta name="description" content="Learn how UniStash's simple 3-step process makes student luggage storage easy and affordable for NMU students in Gqeberha.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Arial:wght@400;700&display=swap');
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+        .payment-notice {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 40;
+        }
+        .step-card {
+            border-left: 2px solid black;
+            position: relative;
+        }
+        .step-card:first-child {
+            border-left: none;
+        }
+        .step-number {
+            position: absolute;
+            left: -24px;
+            top: 0;
+            width: 48px;
+            height: 48px;
+            background-color: black;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        .size-comparison {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body class="bg-white text-black">
+    <!-- Payment Notice Banner -->
+    <div class="payment-notice bg-black text-white py-2 px-4 text-center text-sm">
+        <p>IMPORTANT PAYMENT NOTICE: No referrer is authorized to collect money from any student. All payments must be made ONLY to our official bank account via the booking form.</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="border-b border-gray-200 py-4 px-6">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="mr-4">
+                    <div class="w-10 h-10 bg-black rounded-full flex items-center justify-center">
+                        <div class="w-6 h-6 bg-white rounded-sm"></div>
+                    </div>
+                </div>
+                <span class="font-bold text-xl">UniStash</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="font-medium">Home</a>
+                <a href="about.html" class="font-medium">About</a>
+                <a href="#" class="font-bold">How It Works</a>
+                <a href="pricing.html" class="font-medium">Pricing</a>
+                <a href="referral.html" class="font-medium">Referral Program</a>
+                <a href="faq.html" class="font-medium">FAQ</a>
+                <a href="contact.html" class="font-medium">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <i data-feather="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-16 px-6 bg-gray-100">
+        <div class="container mx-auto">
+            <h1 class="text-4xl font-bold mb-4">UniStash: Simple, Secure Storage in 3 Easy Steps</h1>
+            <p class="text-xl">Designed specifically for NMU students in Gqeberha</p>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="py-16 px-6">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="step-card pl-8 pr-4 py-4">
+                    <div class="step-number">1</div>
+                    <h2 class="text-2xl font-bold mb-4">Book Your Spot</h2>
+                    <p class="mb-4">Secure your unit fast with our quick online booking form. Get your R150 deposit paid, and your space is reserved!</p>
+                    <p class="mb-4 font-bold">(Remember, all payments are made only via the official bank account details on the form.)</p>
+                    <a href="#" class="text-black font-bold underline">Book Now →</a>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="step-card pl-8 pr-4 py-4">
+                    <div class="step-number">2</div>
+                    <h2 class="text-2xl font-bold mb-4">Drop Off Your Stuff</h2>
+                    <p class="mb-4">Bring your securely packed items to our convenient Gqeberha drop-off point at your scheduled time.</p>
+                    <p class="mb-4">We'll verify everything and ensure it's logged safely.</p>
+                    <p class="font-bold">Remember to bring your NMU student card for verification.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="pl-8 pr-4 py-4">
+                    <div class="step-number">3</div>
+                    <h2 class="text-2xl font-bold mb-4">Collect & Relax</h2>
+                    <p class="mb-4">When you're ready, collect your items on your scheduled date.</p>
+                    <p>Your belongings will be waiting for you, just as you left them!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Size Comparison -->
+    <section class="py-16 px-6 bg-gray-100">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-8">Exactly How Much Space Do You Get?</h2>
+            <div class="size-comparison p-8 rounded-lg">
+                <p class="text-center text-xl mb-6">Each Standard UniStash Unit gives you ample space, equivalent to:</p>
+                <div class="flex justify-center mb-6">
+                    <div class="text-center mx-8">
+                        <div class="w-24 h-24 bg-gray-300 mx-auto mb-4"></div>
+                        <p>Two mini-bar fridges</p>
+                        <p class="text-sm">(approx. 80cm x 60cm x 50cm)</p>
+                    </div>
+                </div>
+                <p class="text-center">Need more space? We charge a fair R25 for each extra item that exceeds these dimensions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extra Details -->
+    <section class="py-16 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">What Counts as an Extra Item?</h3>
+                    <p class="mb-4">An "extra item" is anything that significantly exceeds the dimensions of one of the two 'mini-bar fridge' slots, or any item brought without prior arrangement.</p>
+                    <p>We charge a fair R25 for each extra item to keep our base prices affordable for all NMU students.</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Drop-off Service Only</h3>
+                    <p class="mb-4">To keep our prices super affordable for NMU students, we operate a convenient drop-off service only – no pickup service.</p>
+                    <p>We recommend using low-cost ride-share options or splitting transport with a friend!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Refund Policy -->
+    <section class="py-16 px-6 bg-black text-white">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl font-bold mb-6">Your Peace of Mind & Our Refund Policy</h2>
+            <p class="mb-4">Your R150 deposit has a 15-day grace period for a full refund, starting from the payment date.</p>
+            <p class="mb-6">However, please note that deposits become entirely non-refundable after November 15th, 2025 (whichever comes first).</p>
+            <a href="terms.html" class="font-bold underline">See our full T&Cs for detailed information →</a>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 px-6">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Ready to Store Your Belongings the UniStash Way?</h2>
+            <p class="mb-8">Join hundreds of NMU students who trust us with their storage needs.</p>
+            <a href="#" class="bg-black text-white py-3 px-8 rounded-full font-bold inline-block">Book Your Storage Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 px-6">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-4">
+                            <div class="w-6 h-6 bg-black rounded-sm"></div>
+                        </div>
+                        <span class="font-bold text-xl">UniStash</span>
+                    </div>
+                    <p class="mb-4">Your Semester, Sorted. Your Cash, Earned.</p>
+                    <p>A Project of Simiey Corp</p>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="hover:underline">About Us</a></li>
+                        <li><a href="how-it-works.html" class="hover:underline">How It Works</a></li>
+                        <li><a href="pricing.html" class="hover:underline">Pricing</a></li>
+                        <li><a href="referral.html" class="hover:underline">Referral Program</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="faq.html" class="hover:underline">FAQ</a></li>
+                        <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+                        <li><a href="terms.html" class="hover:underline">Terms & Conditions</a></li>
+                        <li><a href="privacy.html" class="hover:underline">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Connect</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-8 h-8 bg-white text-black rounded-full flex items-center justify-center">
+                            <i data-feather="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 bg-white text-black rounded-full flex items-center justify-center">
+                            <i data-feather="youtube" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <p>Proudly serving NMU students in Gqeberha, Eastern Cape</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+                <p>© 2023 UniStash (A Simiey Corp Project). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="sticky-cta md:hidden bg-black text-white py-3 px-6 text-center">
+        <a href="#" class="font-bold">Book Your Storage Now →</a>
+    </div>
+
+    <script>
+        AOS.init();
+        feather.replace();
+    </script>
+</body>
+</html>
